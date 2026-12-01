@@ -1,0 +1,29 @@
+
+MODEL USES-linear regression,decision tree,random forest
+
+Predicting Freight Cost
+
+Objective: Predict freight cost for a vendor invoice using quantity and dollars, to improve cost forecasting, budgeting, and vendor negotiation.
+
+. Freight is a non-trivial component of landed cost.
+. Poor freight estimates distort margin and inventory planning.
+. Automating freight estimation helps procurement teams forecast true cost before invoice arrival.
+
+
+
+
+
+
+
+
+
+MODEL USE - classification
+
+Flagging Vendor Invoices for Manual Review
+
+Objective: Predict whether a vendor invoice should be flagged for manual approval based on abnormal cost, freight, or delivery patterns, in order to reduce
+financial risk, improve operational efficiency, and prioritize human review where it adds the most value.
+
+. Manual invoice review is time-consuming and does not scale with transaction volume.
+. Abnormal freight charges, pricing deviations, or delivery delays often indicate errors, disputes, or compliance risks.
+. An automated flagging system enables finance teams to focus attention on high-risk invoices while allowing low-risk invoices to be processed automatically.
